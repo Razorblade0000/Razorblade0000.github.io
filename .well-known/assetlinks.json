@@ -1,1 +1,8 @@
-
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.razorblade0000.twa",
+    "sha256_cert_fingerprints": ["69:5B:38:BB:73:5F:76:A9:2A:9B:B4:BE:A5:E8:C9:F2:8D:AC:43:FE:1B:3F:88:1A:E3:9B:4C:29:1A:4C:A3:96"]
+  }
+}]
